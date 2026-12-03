@@ -1,6 +1,6 @@
 # 🔍 Exploratory Data Analysis w/ SQL: Job Market Analytics
 
-![EDA Project Overview](../../Resources/images/1_1_Project1_EDA.png)
+![EDA Project Overview](../Images/1_1_Project1_EDA.png)
 
 A SQL project analyzing the data engineer job market using real world job posting data. It demonstrates my ability to **write production-quality analytical SQL, design efficient queries, and turn business questions into data-driven insights**.
 
@@ -98,6 +98,3 @@ By querying across these interconnected tables, I extracted insights about skill
 - **Calculated Metrics**: Derived optimal score combining log-transformed demand with median salary
 - **HAVING Clause**: Filtering aggregated results (skills with >= 100 postings)
 - **NULL Handling**: Proper filtering of incomplete records (`salary_year_avg IS NOT NULL`)
-
-**Project 1 OVERVIEW**
-![Project 1 OVERVIEW](../Images/1_1_Project1_EDA.png)
