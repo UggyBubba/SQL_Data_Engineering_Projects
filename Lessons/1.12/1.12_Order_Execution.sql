@@ -29,6 +29,3 @@ LIMIT 10
 
 --
 SELECT * FROM information_schema.tables;
-
--- 
-select 8;
